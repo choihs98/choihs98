@@ -57,3 +57,7 @@
 <br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%"/>
+
+<img src="https://img.shields.io/badge/C%23-Advanced-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/React-Intermediate-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+<img src="https://img.shields.io/badge/Rust-Beginner-000000?style=for-the-badge&logo=rust&logoColor=white" />
