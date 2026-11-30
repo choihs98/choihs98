@@ -18,40 +18,38 @@
 
 <br/>
 
-<div align=center><h1>📚 STACKS</h1></div>
+## 🛠️ Tech Stack
 
-<div align=center>
-  <img src="https://img.shields.io/badge/c%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white">
-  <img src="https://img.shields.io/badge/.net-512BD4?style=for-the-badge&logo=dotnet&logoColor=white">
-  <img src="https://img.shields.io/badge/delphi-EE1F35?style=for-the-badge&logo=delphi&logoColor=white">
-  <img src="https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <br>
+### 💻 Development
+<img src="https://img.shields.io/badge/C%23-Advanced-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/.NET-Intermediate-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/Delphi-Intermediate-EE1F35?style=for-the-badge&logo=delphi&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-Intermediate-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-Intermediate-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 
-  <img src="https://img.shields.io/badge/sql_server-CC2927?style=for-the-badge&logoColor=white">
-  <img src="https://img.shields.io/badge/erp-2E3A59?style=for-the-badge&logoColor=white">
-  <br>
+### 🗄️ Database & ERP
+<img src="https://img.shields.io/badge/SQL_Server-Intermediate-CC2927?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/ERP-Intermediate-2E3A59?style=for-the-badge&logoColor=white" />
 
-  <img src="https://img.shields.io/badge/windows_server-0078D4?style=for-the-badge&logoColor=white">
-  <img src="https://img.shields.io/badge/active_directory-0078D4?style=for-the-badge&logoColor=white">
-  <img src="https://img.shields.io/badge/microsoft_365-D83B01?style=for-the-badge&logoColor=white">
-  <img src="https://img.shields.io/badge/exchange_online-0364B8?style=for-the-badge&logoColor=white">
-  <img src="https://img.shields.io/badge/citrix-452170?style=for-the-badge&logo=citrix&logoColor=white">
-  <br>
+### 🌐 Infra & Cloud
+<img src="https://img.shields.io/badge/Windows_Server-Advanced-0078D4?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/Active_Directory-Advanced-0078D4?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/Microsoft_365-Advanced-D83B01?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/Exchange_Online-Advanced-0364B8?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/Citrix-Intermediate-452170?style=for-the-badge&logo=citrix&logoColor=white" />
 
-  <img src="https://img.shields.io/badge/symantec_dlp-FDB511?style=for-the-badge&logo=broadcom&logoColor=black">
-  <img src="https://img.shields.io/badge/sepm-FDB511?style=for-the-badge&logo=broadcom&logoColor=black">
-  <img src="https://img.shields.io/badge/genians_nac-00A0E9?style=for-the-badge&logoColor=white">
-  <img src="https://img.shields.io/badge/ms_purview-742774?style=for-the-badge&logoColor=white">
-  <br>
+### 🔐 Security
+<img src="https://img.shields.io/badge/Symantec_DLP-Advanced-FDB511?style=for-the-badge&logo=broadcom&logoColor=black" />
+<img src="https://img.shields.io/badge/SEPM-Advanced-FDB511?style=for-the-badge&logo=broadcom&logoColor=black" />
+<img src="https://img.shields.io/badge/Genians_NAC-Advanced-00A0E9?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/MS_Purview-Intermediate-742774?style=for-the-badge&logoColor=white" />
 
-  <img src="https://img.shields.io/badge/visual_studio-5C2D91?style=for-the-badge&logoColor=white">
-  <img src="https://img.shields.io/badge/vs_code-007ACC?style=for-the-badge&logoColor=white">
-  <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white">
-  <img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/svn-809CC9?style=for-the-badge&logo=subversion&logoColor=white">
-  <br>
-</div>
+### 🧰 Tools
+<img src="https://img.shields.io/badge/Visual_Studio-Advanced-5C2D91?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/VS_Code-Advanced-007ACC?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-Intermediate-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-Intermediate-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/SVN-Intermediate-809CC9?style=for-the-badge&logo=subversion&logoColor=white" />
 
 <br/>
 
