@@ -1,27 +1,22 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=CHOI%20HYEONG%20SEOP&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Infra%20%C2%B7%20Security%20%C2%B7%20Development&descAlignY=58&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=160&section=header&text=CHOI%20HYEONG%20SEOP&fontSize=38&fontColor=ffffff&fontAlignY=36&desc=Infra%20%C2%B7%20Security%20%C2%B7%20Development&descAlignY=58&descSize=16" width="100%"/>
 
 </div>
 
-<br/>
-
 ## 💼 Career
 
-### 🏢 제일일렉트릭 &nbsp;<sub>경영본부 AX 전략팀 · 주임 · 현재</sub>
+### <img src="./assets/cheil.png" height="26"/> &nbsp;제일일렉트릭 &nbsp;<sub>경영본부 AX 전략팀 · 주임 · 현재</sub>
 > 💻 Delphi / C# 기반 사내 소프트웨어 개발 및 유지보수  
 > 📊 ERP 시스템 운영 및 관리  
 > 🌐 서버 · 네트워크 인프라 운영  
 > 🔐 정보보안 및 IT 시스템 관리  
 
-### ☁️ 제니스클라우드 &nbsp;<sub>영남지사 FS2팀 · 2025.02 – 2026.10</sub>
+### <img src="./assets/zenith.png" height="26"/> &nbsp;제니스클라우드 &nbsp;<sub>영남지사 FS2팀 · 2025.02 – 2026.10</sub>
 > 👥 Active Directory · Exchange / Exchange Online · Microsoft 365 운영  
 > 🔄 Azure AD Connect 기반 하이브리드 계정 관리  
 > 🛡️ Symantec DLP / SEPM · Genians NAC 보안 솔루션 운영  
 > 🔎 Microsoft Purview / eDiscovery · Citrix 운영  
-
-### 🏭 부광정공 &nbsp;<sub>ERP 관리팀 · 현장실습 · 2023.11 – 2024.02</sub>
-> 📊 ERP 시스템 운영 · 유지보수  
 
 <br/>
 
