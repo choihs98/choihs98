@@ -6,7 +6,7 @@
 
 ## 💼 Career
 
-### <img src="./assets/cheil.png" height="26"/> &nbsp;제일일렉트릭 &nbsp;<sub>경영본부 AX 전략팀 · 주임 · 현재</sub>
+### <img src="./assets/cheil.png" height="26"/> &nbsp;제일일렉트릭 &nbsp;<sub>경영본부 AX 전략팀 · 주임 · 2026.10 - </sub>
 > 💻 Delphi / C# 기반 사내 소프트웨어 개발 및 유지보수  
 > 📊 ERP 시스템 운영 및 관리  
 > 🌐 서버 · 네트워크 인프라 운영  
