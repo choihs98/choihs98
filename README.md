@@ -14,7 +14,7 @@
 
 ### <img src="./assets/zenith.png" height="26"/> &nbsp;제니스클라우드 &nbsp;<sub>영남지사 FS2팀 · 2025.02 – 2026.10</sub>
 > 🌐 Microsoft 인프라 운영 <sub>(AD · Exchange · M365)</sub>  
-> 🔐 보안 솔루션 운영 <sub>(Symantec EP · DLP · AXGATE VPN · Citrix · PrintChaser)</sub>  
+> 🔐 보안 솔루션 운영 <sub>(EP · DLP · VPN · Citrix XenApp · PrintChaser)</sub>  
 
 <br/>
 
