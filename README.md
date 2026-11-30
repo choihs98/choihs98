@@ -58,8 +58,8 @@
   <tr>
     <td align="center">🔐 <b>Security</b></td>
     <td>
-      <img src="https://img.shields.io/badge/symantec_ep-FDB511?style=for-the-badge&logo=broadcom&logoColor=black">
-      <img src="https://img.shields.io/badge/symantec_dlp-FDB511?style=for-the-badge&logo=broadcom&logoColor=black">
+      <img src="https://img.shields.io/badge/ep_(symantec)-FDB511?style=for-the-badge&logo=broadcom&logoColor=black">
+      <img src="https://img.shields.io/badge/dlp_(symantec)-FDB511?style=for-the-badge&logo=broadcom&logoColor=black">
       <img src="https://img.shields.io/badge/vpn_(axgate)-1E4E9C?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjQiIHk9IjExIiB3aWR0aD0iMTYiIGhlaWdodD0iMTAiIHJ4PSIyIi8%2BPHBhdGggZD0iTTggMTFWN2E0IDQgMCAwIDEgOCAwdjRNMTIgMTV2MiIvPjwvc3ZnPg%3D%3D&logoColor=white">
       <img src="https://img.shields.io/badge/citrix_(xenapp)-452170?style=for-the-badge&logo=citrix&logoColor=white">
       <img src="https://img.shields.io/badge/printchaser_(wowsoft)-2B7A78?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik02IDlWM2gxMnY2Ii8%2BPHJlY3QgeD0iMyIgeT0iOSIgd2lkdGg9IjE4IiBoZWlnaHQ9IjgiIHJ4PSIyIi8%2BPHBhdGggZD0iTTYgMTRoMTJ2N0g2eiIvPjwvc3ZnPg%3D%3D&logoColor=white">
