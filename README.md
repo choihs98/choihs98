@@ -6,7 +6,7 @@
 
 ## 💼 Career
 
-### <img src="./assets/cheil.png" height="26"/> &nbsp;제일일렉트릭 &nbsp;<sub>경영본부 AX 전략팀 · 주임 · 2026.10 - </sub>
+### <img src="./assets/cheil.png" height="26"/> &nbsp;제일일렉트릭 &nbsp;<sub>경영본부 AX 전략팀 · 주임 · 현재</sub>
 > 💻 Delphi / C# 기반 사내 소프트웨어 개발 및 유지보수  
 > 📊 ERP 시스템 운영 및 관리  
 > 🌐 서버 · 네트워크 인프라 운영  
@@ -22,9 +22,10 @@
 
 | 분야 | 스택 |
 |:---:|:---|
-| 💻 **Dev** | <img src="https://img.shields.io/badge/C%23-ADV-512BD4?style=flat-square&logo=dotnet&logoColor=white"/> <img src="https://img.shields.io/badge/.NET-INT-512BD4?style=flat-square&logo=dotnet&logoColor=white"/> <img src="https://img.shields.io/badge/Delphi-INT-EE1F35?style=flat-square&logo=delphi&logoColor=white"/> <img src="https://img.shields.io/badge/Python-INT-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-INT-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/> |
-| 🗄️ **DB** | <img src="https://img.shields.io/badge/SQL_Server-INT-CC2927?style=flat-square"/> <img src="https://img.shields.io/badge/ERP-INT-2E3A59?style=flat-square"/> |
-| 🌐 **Infra** | <img src="https://img.shields.io/badge/Windows_Server-ADV-0078D4?style=flat-square"/> <img src="https://img.shields.io/badge/Active_Directory-ADV-0078D4?style=flat-square"/> <img src="https://img.shields.io/badge/Microsoft_365-ADV-D83B01?style=flat-square"/> <img src="https://img.shields.io/badge/Exchange_Online-ADV-0364B8?style=flat-square"/> |
+| 💻 **Language** | <img src="https://img.shields.io/badge/C%23-ADV-512BD4?style=flat-square"/> <img src="https://img.shields.io/badge/Object_Pascal-INT-EE1F35?style=flat-square"/> <img src="https://img.shields.io/badge/Python-INT-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-INT-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/> |
+| 🧩 **Framework** | <img src="https://img.shields.io/badge/.NET-INT-512BD4?style=flat-square&logo=dotnet&logoColor=white"/> <img src="https://img.shields.io/badge/Delphi-INT-EE1F35?style=flat-square&logo=delphi&logoColor=white"/> |
+| 🗄️ **Database** | <img src="https://img.shields.io/badge/SQL_Server-INT-CC2927?style=flat-square"/> |
+| 🌐 **Infra & Cloud** | <img src="https://img.shields.io/badge/Windows_Server-ADV-0078D4?style=flat-square"/> <img src="https://img.shields.io/badge/Active_Directory-ADV-0078D4?style=flat-square"/> <img src="https://img.shields.io/badge/Microsoft_365-ADV-D83B01?style=flat-square"/> <img src="https://img.shields.io/badge/Exchange_Online-ADV-0364B8?style=flat-square"/> |
 | 🔐 **Security** | <img src="https://img.shields.io/badge/Symantec_DLP-ADV-FDB511?style=flat-square&logo=broadcom&logoColor=black"/> <img src="https://img.shields.io/badge/SEPM-ADV-FDB511?style=flat-square&logo=broadcom&logoColor=black"/> <img src="https://img.shields.io/badge/Genians_NAC-ADV-00A0E9?style=flat-square"/> <img src="https://img.shields.io/badge/MS_Purview-INT-742774?style=flat-square"/> <img src="https://img.shields.io/badge/Citrix-INT-452170?style=flat-square&logo=citrix&logoColor=white"/> |
 | 🧰 **Tools** | <img src="https://img.shields.io/badge/Visual_Studio-ADV-5C2D91?style=flat-square"/> <img src="https://img.shields.io/badge/VS_Code-ADV-007ACC?style=flat-square"/> <img src="https://img.shields.io/badge/Git-INT-F05032?style=flat-square&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub-INT-181717?style=flat-square&logo=github&logoColor=white"/> <img src="https://img.shields.io/badge/SVN-INT-809CC9?style=flat-square&logo=subversion&logoColor=white"/> |
 
